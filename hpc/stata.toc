@@ -1,0 +1,5 @@
+0
+1
+2
+3
+p hpc Specification test to discriminate between models for non-negative data with many zeros Use hpc With STATA 19
